@@ -1,0 +1,10 @@
+﻿size,overlap,question,top_source,distance,chunk_count
+100,20,재택근무 신청은 며칠 전에 해야 하나요?,remote_work.txt,0.3863,11
+100,20,교육비 지원 한도는 얼마인가요?,education.txt,0.2116,11
+100,20,업무용 기기를 분실하면 어디에 신고하나요?,security.txt,0.4785,11
+160,30,재택근무 신청은 며칠 전에 해야 하나요?,remote_work.txt,0.4527,7
+160,30,교육비 지원 한도는 얼마인가요?,education.txt,0.1727,7
+160,30,업무용 기기를 분실하면 어디에 신고하나요?,remote_work.txt,0.263,7
+240,40,재택근무 신청은 며칠 전에 해야 하나요?,remote_work.txt,0.4717,6
+240,40,교육비 지원 한도는 얼마인가요?,education.txt,0.2019,6
+240,40,업무용 기기를 분실하면 어디에 신고하나요?,security.txt,0.7202,6

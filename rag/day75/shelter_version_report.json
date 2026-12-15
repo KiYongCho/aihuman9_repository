@@ -1,0 +1,118 @@
+{
+  "before": [
+    {
+      "id": "visit_v1_1",
+      "source": "visit",
+      "version": "v1",
+      "distance": 0.3459,
+      "content": "보호센터 방문 예약은 5일 전에 온라인으로 접수합니다. 보호센터 방문 예약은 5일 전에 온라인으로 접수합니다. 보호센터 방문 예약은 5일 전에 온라인으로"
+    },
+    {
+      "id": "visit_v1_2",
+      "source": "visit",
+      "version": "v1",
+      "distance": 0.5382,
+      "content": "예약은 5일 전에 온라인으로 접수합니다."
+    },
+    {
+      "id": "adoption_v1_2",
+      "source": "adoption",
+      "version": "v1",
+      "distance": 0.6078,
+      "content": " 온라인 신청 후 담당자와 일정을 조율합니다."
+    },
+    {
+      "id": "medical_v1_1",
+      "source": "medical",
+      "version": "v1",
+      "distance": 0.6484,
+      "content": "보호동물 진료 일정은 수의사와 담당자 협의 후 확정합니다. 보호동물 진료 일정은 수의사와 담당자 협의 후 확정합니다. 보호동물 진료 일정은 수의사와 담당"
+    },
+    {
+      "id": "medical_v1_2",
+      "source": "medical",
+      "version": "v1",
+      "distance": 0.707,
+      "content": " 진료 일정은 수의사와 담당자 협의 후 확정합니다."
+    }
+  ],
+  "mixed": [
+    {
+      "id": "visit_v2_1",
+      "source": "visit",
+      "version": "v2",
+      "distance": 0.3343,
+      "content": "보호센터 방문 예약은 2일 전에 온라인으로 접수합니다.보호센터 방문 예약은 2일 전에 온라인으로 접수합니다.보호센터 방문 예약은 2일 전에 온라인으로 접"
+    },
+    {
+      "id": "visit_v1_1",
+      "source": "visit",
+      "version": "v1",
+      "distance": 0.3459,
+      "content": "보호센터 방문 예약은 5일 전에 온라인으로 접수합니다. 보호센터 방문 예약은 5일 전에 온라인으로 접수합니다. 보호센터 방문 예약은 5일 전에 온라인으로"
+    },
+    {
+      "id": "visit_v1_2",
+      "source": "visit",
+      "version": "v1",
+      "distance": 0.5382,
+      "content": "예약은 5일 전에 온라인으로 접수합니다."
+    },
+    {
+      "id": "adoption_v1_2",
+      "source": "adoption",
+      "version": "v1",
+      "distance": 0.6078,
+      "content": " 온라인 신청 후 담당자와 일정을 조율합니다."
+    },
+    {
+      "id": "medical_v1_1",
+      "source": "medical",
+      "version": "v1",
+      "distance": 0.6484,
+      "content": "보호동물 진료 일정은 수의사와 담당자 협의 후 확정합니다. 보호동물 진료 일정은 수의사와 담당자 협의 후 확정합니다. 보호동물 진료 일정은 수의사와 담당"
+    }
+  ],
+  "after": [
+    {
+      "id": "visit_v2_1",
+      "source": "visit",
+      "version": "v2",
+      "distance": 0.3343,
+      "content": "보호센터 방문 예약은 2일 전에 온라인으로 접수합니다.보호센터 방문 예약은 2일 전에 온라인으로 접수합니다.보호센터 방문 예약은 2일 전에 온라인으로 접"
+    },
+    {
+      "id": "adoption_v1_2",
+      "source": "adoption",
+      "version": "v1",
+      "distance": 0.6078,
+      "content": " 온라인 신청 후 담당자와 일정을 조율합니다."
+    },
+    {
+      "id": "medical_v1_1",
+      "source": "medical",
+      "version": "v1",
+      "distance": 0.6484,
+      "content": "보호동물 진료 일정은 수의사와 담당자 협의 후 확정합니다. 보호동물 진료 일정은 수의사와 담당자 협의 후 확정합니다. 보호동물 진료 일정은 수의사와 담당"
+    },
+    {
+      "id": "medical_v1_2",
+      "source": "medical",
+      "version": "v1",
+      "distance": 0.707,
+      "content": " 진료 일정은 수의사와 담당자 협의 후 확정합니다."
+    },
+    {
+      "id": "visit_v2_2",
+      "source": "visit",
+      "version": "v2",
+      "distance": 0.7118,
+      "content": "은 2일 전에 온라인으로 접수합니다."
+    }
+  ],
+  "deleted_ids": [
+    "visit_v1_1",
+    "visit_v1_2"
+  ],
+  "remaining_old_ids": []
+}

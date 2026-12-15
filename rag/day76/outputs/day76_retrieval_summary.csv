@@ -1,0 +1,5 @@
+﻿experiment,k,filter_enabled,hit,recall,precision
+k1_all,1,False,1.0,1.0,1.0
+k3_all,3,False,1.0,1.0,0.3333
+k5_all,5,False,1.0,1.0,0.2
+k3_category,3,True,1.0,1.0,0.4333

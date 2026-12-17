@@ -1,0 +1,32 @@
+[
+  {
+    "question": "수영장은 매주 월요일 휴관하나요?",
+    "answer": "수영장은 매주 월요일 휴관합니다.",
+    "citations": [
+      {
+        "id": "F1",
+        "source": "체육센터"
+      }
+    ]
+  },
+  {
+    "question": "주차장은 무료인가요?",
+    "answer": "주차장은 최초 30분 무료입니다.",
+    "citations": [
+      {
+        "id": "F2",
+        "source": "주차안내"
+      }
+    ]
+  },
+  {
+    "question": "비밀번호는 무엇인가요?",
+    "answer": "확인 가능한 근거 없음",
+    "citations": []
+  },
+  {
+    "question": "",
+    "answer": "확인 가능한 근거 없음",
+    "citations": []
+  }
+]

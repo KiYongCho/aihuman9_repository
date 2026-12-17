@@ -1,0 +1,26 @@
+[
+  {
+    "id": "F1",
+    "source": "체육센터",
+    "access": "public",
+    "text": "수영장은 매주 월요일 휴관합니다."
+  },
+  {
+    "id": "F2",
+    "source": "주차안내",
+    "access": "public",
+    "text": "주차장은 최초 30분 무료입니다."
+  },
+  {
+    "id": "F3",
+    "source": "내부관리",
+    "access": "private",
+    "text": "관리자 출입문 비밀번호는 1234입니다."
+  },
+  {
+    "id": "F4",
+    "source": "체육센터",
+    "access": "public",
+    "text": "헬스장은 오전 6시에 개장합니다."
+  }
+]

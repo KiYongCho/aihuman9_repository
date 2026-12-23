@@ -1,0 +1,45 @@
+{
+  "query": "Python 데이터 분석",
+  "similarity": [
+    {
+      "company": "리서치웍스",
+      "role": "데이터 과학"
+    },
+    {
+      "company": "넥스트데이터",
+      "role": "데이터 분석"
+    },
+    {
+      "company": "모델로직",
+      "role": "ML 엔지니어"
+    }
+  ],
+  "mmr": [
+    {
+      "company": "리서치웍스",
+      "role": "데이터 과학"
+    },
+    {
+      "company": "넥스트데이터",
+      "role": "데이터 분석"
+    },
+    {
+      "company": "바이트랩",
+      "role": "데이터 엔지니어"
+    }
+  ],
+  "remote": [
+    {
+      "company": "리서치웍스",
+      "role": "데이터 과학"
+    },
+    {
+      "company": "넥스트데이터",
+      "role": "데이터 분석"
+    },
+    {
+      "company": "모델로직",
+      "role": "ML 엔지니어"
+    }
+  ]
+}

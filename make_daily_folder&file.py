@@ -14,6 +14,7 @@ def make_directory(path: Path) -> bool:
     return False
 
 # 파일 생성 함수
+
 def make_file(path: Path) -> bool:
     if not path.exists():
         with path.open(mode='w', encoding='utf-8') as file:
